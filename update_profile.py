@@ -82,8 +82,8 @@ def fetch_stats():
             with urllib.request.urlopen(req) as r:
                 u = json.loads(r.read().decode("utf-8"))
             return {
-                "repos": u.get("public_repos", 5),
-                "commits": 136,
+                "repos": u.get("public_repos", 9),
+                "commits": 537,
             }
         except Exception as e:
             print(f"Fallback fetch error: {e}")
